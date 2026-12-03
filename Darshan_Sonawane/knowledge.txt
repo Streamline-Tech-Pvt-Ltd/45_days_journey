@@ -19,7 +19,7 @@ BACKEND
 
 DATABASE
 - MongoDB: Collections, Documents, CRUD
-- MySQL: Tables, Queries, Joins
+- MySQL: Tables, Queries
 
 DATA ANALYTICS
 - NumPy: Arrays, Operations
