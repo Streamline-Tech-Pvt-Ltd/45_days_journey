@@ -1,0 +1,7 @@
+Languages: C, Java, Python
+
+Web: HTML, CSS, JavaScript
+
+Database: MySQL,
+
+Tools: Git, GitHub, VS Code
