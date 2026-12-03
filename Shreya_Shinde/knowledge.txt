@@ -1,0 +1,42 @@
+PROGRAMMING LANGUAGES:
+
+Python:
+- Variables & Data Types
+- Operators
+- If-Else
+- Loops
+- Functions
+- Lists & Dictionaries
+
+Java:
+- Variables & Data Types
+- Classes & Objects
+- Inheritance
+
+DATABASE:
+- MySQL
+  - SQL Queries
+  - CRUD Operations
+  - Joins
+- MongoDB
+  - Collections
+  - CRUD Operations
+
+TOOLS:
+- VS Code
+- Jupyter Notebook
+- Git
+- GitHub
+
+GIT COMMANDS:
+- git init
+- git add
+- git commit
+- git status
+- git push
+- git pull
+- git clone
+
+GITHUB:
+- Creating Repositories
+- Uploading Projects
