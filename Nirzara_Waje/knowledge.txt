@@ -1,21 +1,13 @@
+PROGRAMMING LANGUAGES
 
-Yes! You want a **detailed Technical Knowledge section** with technologies and the concepts you know under each skill, just like your example.
-
-Here is a clean, organized version suitable for your GitHub Profile README, based on your CSE (AIML) background.
-
-# 💻 TECHNICAL KNOWLEDGE
-
-## 🐍 PROGRAMMING LANGUAGES
-
-**Python**
+Python
 
 - Variables & Data Types
 - Operators
 - Conditional Statements (If-Else)
 - Loops
-- Functions
-- Lists, Tuples & Dictionaries
-- Object-Oriented Programming (OOP)
+- Lists
+
 
 **Java**
 
