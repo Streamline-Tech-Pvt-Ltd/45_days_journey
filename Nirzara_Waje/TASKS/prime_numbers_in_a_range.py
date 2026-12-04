@@ -2,13 +2,17 @@
 
 # Question: Take a start and end number from the user. Print all prime numbers in that range and also print their sum.
 
-start = int(input("Enter the start number: "))
-end = int(input("Enter the end number: "))
+start = int(input("Enter start: "))
+end = int(input("Enter end: "))
+total = 0
 
-def is_prime(num):
-    if num < 2:
-        return False
-    for i in range(2, int(num**0.5) + 1):
-        if num % i == 0:
-            return False
-    return True
+for n in range(start, end + 1):
+    if n > 1:
+        for i in range(2, n):
+            if n % i == 0:
+                break
+        else:
+            print(n)
+            total += ns
+
+print("Sum =", total)
