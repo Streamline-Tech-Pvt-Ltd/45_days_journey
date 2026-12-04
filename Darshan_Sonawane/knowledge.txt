@@ -1,0 +1,39 @@
+MY TECHNICAL KNOWLEDGE
+-------------------------------------------
+
+PROGRAMMING LANGUAGES
+- Python: Variables, Loops, Functions, Data Types, OOP, Conditions
+- C: Variables, Loops, Arrays, Pointers, Data Types, Conditions
+- C++: Functions, OOP, STL, Data Types, Arrays, Loops, Conditions, Variables
+
+FRONTEND
+- HTML: Elements, Forms, Tables
+- CSS: Flexbox, Grid, Responsive Design
+- React.js: Components, State, Hooks
+- Tailwind CSS: Utility Classes, Responsive Design
+
+BACKEND
+- Node.js: Modules, Events
+- Express.js: Routing, Middleware
+- REST APIs: GET, POST, PUT, PATCH, DELETE
+
+DATABASE
+- MongoDB: Collections, Documents, CRUD
+- MySQL: Tables, Queries
+
+DATA ANALYTICS
+- NumPy: Arrays, Operations
+- Pandas: DataFrames, Data Cleaning
+- Matplotlib: Charts, Graphs
+- Excel: Formulas, Functions, Pivot Tables
+
+TOOLS
+- Git: Init, Add, Commit, Push, Pull
+- GitHub: Repositories, Branches
+- VS Code: Editor, Extensions, Terminal
+- Postman: API Testing
+
+DEPLOYMENT
+- Vercel: Deployment, Domains
+- Netlify: Hosting, Deployment
+- Hostinger: Web Hosting, Domains
