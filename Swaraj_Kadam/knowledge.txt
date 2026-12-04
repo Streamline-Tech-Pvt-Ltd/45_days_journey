@@ -1,0 +1,13 @@
+PROGRAMMING LANGUAGES
+ Python
+ -Basic
+java 
+ -Basic
+
+DATABASE:
+- MySQL 
+  SQL Queries
+
+GITHUB:
+- Creating Repositories
+- Uploading Projects
