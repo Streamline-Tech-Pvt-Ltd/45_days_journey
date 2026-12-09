@@ -26,3 +26,23 @@ VALUES
 (5, 'SQL', 2, 3000.00);
 
 select * from Courses;
+
+#6. Insert at least 15 enrollment records.
+insert into Enrollments (enrollment_id, student_id, course_id, payment_status, marks) values
+(1, 1, 1, 'Paid', 85),
+(2, 2, 2, 'Paid', 90),
+(3, 3, 3, 'Pending', 75),
+(4, 4, 1, 'Paid', 88),
+(5, 5, 4, 'Pending', 92),
+(6, 6, 5, 'Paid', 78),
+(7, 7, 2, 'Paid', 82),
+(8, 8, 3, 'Pending', 70),
+(9, 9, 5, 'Paid', 95),
+(10, 10, 4, 'Paid', 86),
+(11, 1, 2, 'Paid', 89),
+(12, 2, 5, 'Pending', 76),
+(13, 3, 1, 'Paid', 80),
+(14, 5, 3, 'Paid', 91),
+(15, 7, 4, 'Pending', 84);
+
+select * from Enrollments;
