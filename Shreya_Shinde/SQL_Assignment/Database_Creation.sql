@@ -1,10 +1,10 @@
---1. Create the database.
+-- 1. Create the database.
 CREATE DATABASE StremlineTech;
 
---2. Select the database.
+-- 2. Select the database.
 USE StremlineTech;
 
---3. Create all three tables.
+-- 3. Create all three tables.
 CREATE TABLE Students (
     student_id INT PRIMARY KEY,
     student_name VARCHAR(100),
