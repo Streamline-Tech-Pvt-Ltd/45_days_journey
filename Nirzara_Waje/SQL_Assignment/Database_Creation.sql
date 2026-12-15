@@ -1,3 +1,5 @@
+--PART 1: DATABASE CREATION AND BASIC SQL
+
 #create the database
 create DATABASE Streamline_Internship;
 
